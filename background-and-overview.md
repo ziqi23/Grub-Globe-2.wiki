@@ -1,0 +1,3 @@
+Grub Globe is a "global food explorer" MERN fullstack app that helps users discover and cook new foods.
+
+On an interactive and stunning data visualization, users can explore cuisines and recipes from around the world. They can launch a ‘let’s get cooking’ flow to guide them step by step in the kitchen, with additional guidance from an AI assistant when they need it. Users want to come back and explore more thanks to a system of achievement badges that reward their international cooking adventures.
