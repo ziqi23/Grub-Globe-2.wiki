@@ -1,6 +1,11 @@
-* MERN stack
-* Spoonacular food api
-* OpenAI api for AI assistant - the capabilities and limitations, including pricing, contain some unknowns. 
-* 2d and 3d data visualization libraries for the world cuisine globe and recipe data
-* Figma
-* Heroku
+This project is implemented with the following technologies:
+
+- `React` and `JavaScript` frontend with `CSS3` styling and `Redux state`
+- `MongoDB`, `Mongoose`, `Node.js`, `Express` backend
+- `OpenAI`'s text-davinci-003 and gpt-3.5-turbo models to create 2 AI assistants
+- `Three.js` library for globe visual
+- `AWS` for hosting recipe images and `Active Storage` for using images in app
+- `Heroku` for app hosting
+- `Webpack` to bundle and transpile the source code
+- `npm` to manage project dependencies
+- `Spoonacular` API for recipes
