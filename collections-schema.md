@@ -37,7 +37,16 @@
     timestamps: true
 })
 ```
-
+- Validate login:
+  - `Email` has email format
+  - `Password` is between 6 and 30 characters
+- Validate signup:
+  - `Email` has email format and is unique (case insensitive)
+  - `Password` is between 6 and 30 characters
+  - `Username` is between 2 and 30 characters
+  - `firstName` `lastName` exist
+- Validate complete recipe:
+  - `userId` `recipeId` exist
 ***
 
 ## Recipe
@@ -121,6 +130,8 @@
   }
 })
 ```
+- Validate recipe:
+  - `country` `recipeName` `recipeAuthor` `ingredients` `nutrition` `recipeInstructions` exist
 
 ***
 
@@ -167,6 +178,12 @@
   }
 )
 ```
+- Validate review:
+  - `title` is between 5 and 100 characters
+  - `text` is between 10 and 500 characters
+  - `wouldMakeAgain` `wouldRecommend` are booleans
+  - `starRating` is integer between 1 and 5
+  - user must have completed recipe before reviewing it
 
 ***
 
@@ -189,3 +206,5 @@
   }
 )
 ```
+- Validate favorite:
+  - `recipe` exists
